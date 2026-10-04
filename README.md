@@ -3,7 +3,7 @@
 Upload a CSV or Excel file and analyse it in your browser. Profile data quality, build charts with clicks, write SQL, ask questions in plain English, and export a report.
 
 ## Features
-| Tab | What it does | Needs API credit? |
+| Page | What it does | Needs API credit? |
 |---|---|---|
 | **Overview** | Row/column counts, date range, data-quality issues (duplicates, missing values, outliers), per-column profile with mini histograms | No |
 | **Explore** | Point-and-click analysis: sum/average/count by category and over time, filters, top N, bar/line/area/pie charts. Shows the SQL it writes | No |
@@ -26,8 +26,13 @@ uv run pytest
 ```
 Tests also run on GitHub on every push (`.github/workflows/test.yml`).
 
+## Design
+"Ivory & Ink": ivory paper, ink text, oxblood and brass accents, Newsreader serif headings with Geist body text, top navigation. A "Midnight" dark variant follows your system setting. Theme lives in `.streamlit/config.toml`; logo in `assets/`.
+
 ## Files
-- `app.py` — Streamlit page: sidebar data management and the five tabs
+- `app.py` — entry point: logo, sidebar data library, top navigation
+- `app_pages/` — one file per page: `overview.py`, `explorer.py`, `sql_lab.py`, `ask_ai.py`, `report_builder.py`
+- `state.py` — session state, shared actions, page header and landing page
 - `ui.py` — shared UI pieces: charts, result cards, number formatting, pin to report
 - `data.py` — loads files into DuckDB, cleans columns, read-only SQL guard
 - `quality.py` — data profiling and quality checks

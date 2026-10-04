@@ -1,63 +1,74 @@
-# Corporate theme: navy + slate, IBM Plex type, crisp 4px corners.
-# Light and dark variants are both defined, so users can switch in Settings.
+# "Ivory & Ink": an editorial, private-banking look.
+# Ivory paper, ink text, oxblood accents, brass details, Newsreader serif headings, Geist body.
+# Light ("Ivory") and dark ("Midnight") are both defined, so users can switch in Settings.
 
 [theme]
-font = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
-headingFont = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@500;600;700&display=swap"
-codeFont = "'IBM Plex Mono':https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap"
+font = "'Geist':https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap"
+headingFont = "'Newsreader':https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap"
+codeFont = "'Geist Mono':https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&display=swap"
 baseFontSize = 14
-codeFontSize = "13px"
-headingFontSizes = ["28px", "21px", "17px", "15px", "14px", "12px"]
-headingFontWeights = [600, 600, 600, 600, 500, 500]
-baseRadius = "4px"
-buttonRadius = "4px"
+codeFontSize = "12.5px"
+headingFontSizes = ["40px", "26px", "20px", "16px", "14px", "12px"]
+headingFontWeights = [500, 500, 500, 600, 600, 600]
+baseRadius = "2px"
+buttonRadius = "2px"
 showWidgetBorder = true
 showSidebarBorder = false
-linkUnderline = false
+linkUnderline = true
 
 [theme.light]
-primaryColor = "#0B3D91"
-backgroundColor = "#FFFFFF"
-secondaryBackgroundColor = "#F3F5F8"
-codeBackgroundColor = "#F3F5F8"
-textColor = "#1B2430"
-linkColor = "#0B3D91"
-borderColor = "#D5DBE3"
-dataframeBorderColor = "#E1E6ED"
-dataframeHeaderBackgroundColor = "#EEF2F7"
-blueColor = "#0B3D91"
-greenColor = "#1E7B4F"
-orangeColor = "#C26A0E"
-redColor = "#B42318"
-grayColor = "#5B6675"
-chartCategoricalColors = ["#0B3D91", "#2E86AB", "#E0A030", "#6C8EAD", "#2F8F5B", "#B42318", "#7A5C99", "#9AA4B2"]
-chartSequentialColors = ["#EEF3FA", "#D3E0F2", "#B1C8E8", "#8AACDB", "#6390CD", "#3F74BD", "#2459A6", "#0B3D91", "#082F70", "#052150"]
+primaryColor = "#6B1E2E"
+backgroundColor = "#F7F4EE"
+secondaryBackgroundColor = "#EFE9DE"
+codeBackgroundColor = "#EFE9DE"
+textColor = "#1A1714"
+linkColor = "#6B1E2E"
+borderColor = "#DCD3C3"
+codeTextColor = "#4A2A22"
+dataframeBorderColor = "#E3DBCD"
+dataframeHeaderBackgroundColor = "#EFE9DE"
+redColor = "#9E2B3B"
+greenColor = "#2F5D46"
+orangeColor = "#A8742E"
+blueColor = "#34506B"
+violetColor = "#5E4A6E"
+grayColor = "#6E655A"
+yellowColor = "#A8834A"
+chartCategoricalColors = ["#6B1E2E", "#A8834A", "#2F5D46", "#34506B", "#8C6D62", "#C9B27C", "#5B5047", "#B0505E"]
+chartSequentialColors = ["#F6EEE6", "#EBD7CB", "#DDBCAB", "#CC9D8A", "#B97C6A", "#A35C4E", "#8B3F3A", "#6B1E2E", "#521624", "#3A0F1A"]
 
 [theme.light.sidebar]
-backgroundColor = "#0B2545"
-secondaryBackgroundColor = "#13315C"
-codeBackgroundColor = "#13315C"
-textColor = "#E6ECF5"
-borderColor = "#24456F"
-primaryColor = "#8DB3F2"
-linkColor = "#8DB3F2"
+backgroundColor = "#1A1714"
+secondaryBackgroundColor = "#26221E"
+codeBackgroundColor = "#26221E"
+textColor = "#EDE6DA"
+borderColor = "#3A342D"
+primaryColor = "#C9A36A"
+linkColor = "#C9A36A"
+grayColor = "#A79C8C"
 
 [theme.dark]
-primaryColor = "#5B8FE8"
-backgroundColor = "#0E1621"
-secondaryBackgroundColor = "#172231"
-codeBackgroundColor = "#172231"
-textColor = "#E6EAF0"
-linkColor = "#8DB3F2"
-borderColor = "#2A3646"
-dataframeBorderColor = "#2A3646"
-dataframeHeaderBackgroundColor = "#1C2939"
-chartCategoricalColors = ["#5B8FE8", "#4FB3D9", "#F0B85A", "#93AFCB", "#4CB980", "#E5675B", "#A588C4", "#AEB7C4"]
+primaryColor = "#9C7A45"  # deep brass: buttons have white text, so keep contrast readable
+backgroundColor = "#12100E"
+secondaryBackgroundColor = "#1C1916"
+codeBackgroundColor = "#1C1916"
+textColor = "#EDE6DA"
+linkColor = "#C9A36A"
+borderColor = "#2E2A25"
+codeTextColor = "#E2C99B"
+dataframeBorderColor = "#2E2A25"
+dataframeHeaderBackgroundColor = "#1C1916"
+grayColor = "#A79C8C"
+chartCategoricalColors = ["#C9A36A", "#C46A78", "#6FA387", "#7D9BB8", "#B89A8E", "#E2CD95", "#9C8F80", "#D98A95"]
 
 [theme.dark.sidebar]
-backgroundColor = "#09111B"
-secondaryBackgroundColor = "#131D2A"
-borderColor = "#2A3646"
+backgroundColor = "#0B0A09"
+secondaryBackgroundColor = "#171512"
+borderColor = "#2E2A25"
+primaryColor = "#C9A36A"
+
+[client]
+toolbarMode = "minimal"
 
 [browser]
 gatherUsageStats = false
