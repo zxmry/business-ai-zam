@@ -14,8 +14,7 @@ from ai import Analyst, is_credit_error
 from data import Database
 
 load_dotenv()
-st.set_page_config(page_title="AI Business Intelligence Assistant", page_icon=":material/insights:",
-                   layout="wide")
+st.set_page_config(page_title="Business Intelligence", page_icon=":material/analytics:", layout="wide")
 
 # ---------- state (one place) ----------
 ss = st.session_state
@@ -112,7 +111,8 @@ with st.sidebar:
         st.badge("AI ready", icon=":material/check:", color="green")
 
 # ---------- empty state ----------
-st.title("AI Business Intelligence Assistant", icon=":material/insights:")
+st.title("Business Intelligence", icon=":material/analytics:")
+st.caption("Analytics workspace · profile, explore, query and report on your business data")
 if not db.tables:
     with st.container(border=True):
         st.subheader("Start with your data")
@@ -151,7 +151,7 @@ with overview_tab:
             st.markdown(f":{'orange' if sev == 'warning' else 'blue'}-badge[{sev}] {msg}")
     with st.container(border=True):
         st.subheader("Columns", icon=":material/view_column:")
-        st.dataframe(prof, hide_index=True, alt=f"Column profile of {t}", column_config={
+        st.dataframe(prof, hide_index=True, alt=f"Column profile of {t}", placeholder="–", column_config={
             "missing %": st.column_config.ProgressColumn(min_value=0, max_value=100, format="%.1f%%"),
             "min": st.column_config.NumberColumn(format="localized"),
             "max": st.column_config.NumberColumn(format="localized"),

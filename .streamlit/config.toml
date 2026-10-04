@@ -1,9 +1,63 @@
+# Corporate theme: navy + slate, IBM Plex type, crisp 4px corners.
+# Light and dark variants are both defined, so users can switch in Settings.
+
 [theme]
-primaryColor = "#2563EB"
-font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
-baseRadius = "8px"
+font = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+headingFont = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@500;600;700&display=swap"
+codeFont = "'IBM Plex Mono':https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap"
+baseFontSize = 14
+codeFontSize = "13px"
+headingFontSizes = ["28px", "21px", "17px", "15px", "14px", "12px"]
+headingFontWeights = [600, 600, 600, 600, 500, 500]
+baseRadius = "4px"
+buttonRadius = "4px"
 showWidgetBorder = true
-chartCategoricalColors = ["#2563EB", "#F97316", "#10B981", "#A855F7", "#EF4444", "#0EA5E9", "#EAB308", "#64748B"]
+showSidebarBorder = false
+linkUnderline = false
+
+[theme.light]
+primaryColor = "#0B3D91"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F5F8"
+codeBackgroundColor = "#F3F5F8"
+textColor = "#1B2430"
+linkColor = "#0B3D91"
+borderColor = "#D5DBE3"
+dataframeBorderColor = "#E1E6ED"
+dataframeHeaderBackgroundColor = "#EEF2F7"
+blueColor = "#0B3D91"
+greenColor = "#1E7B4F"
+orangeColor = "#C26A0E"
+redColor = "#B42318"
+grayColor = "#5B6675"
+chartCategoricalColors = ["#0B3D91", "#2E86AB", "#E0A030", "#6C8EAD", "#2F8F5B", "#B42318", "#7A5C99", "#9AA4B2"]
+chartSequentialColors = ["#EEF3FA", "#D3E0F2", "#B1C8E8", "#8AACDB", "#6390CD", "#3F74BD", "#2459A6", "#0B3D91", "#082F70", "#052150"]
+
+[theme.light.sidebar]
+backgroundColor = "#0B2545"
+secondaryBackgroundColor = "#13315C"
+codeBackgroundColor = "#13315C"
+textColor = "#E6ECF5"
+borderColor = "#24456F"
+primaryColor = "#8DB3F2"
+linkColor = "#8DB3F2"
+
+[theme.dark]
+primaryColor = "#5B8FE8"
+backgroundColor = "#0E1621"
+secondaryBackgroundColor = "#172231"
+codeBackgroundColor = "#172231"
+textColor = "#E6EAF0"
+linkColor = "#8DB3F2"
+borderColor = "#2A3646"
+dataframeBorderColor = "#2A3646"
+dataframeHeaderBackgroundColor = "#1C2939"
+chartCategoricalColors = ["#5B8FE8", "#4FB3D9", "#F0B85A", "#93AFCB", "#4CB980", "#E5675B", "#A588C4", "#AEB7C4"]
+
+[theme.dark.sidebar]
+backgroundColor = "#09111B"
+secondaryBackgroundColor = "#131D2A"
+borderColor = "#2A3646"
 
 [browser]
 gatherUsageStats = false

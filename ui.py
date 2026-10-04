@@ -23,7 +23,7 @@ def number_config(df: pd.DataFrame) -> dict:
 
 
 def table(df: pd.DataFrame, alt_text: str, **kw):
-    st.dataframe(df, hide_index=True, column_config=number_config(df), alt=alt_text, **kw)
+    st.dataframe(df, hide_index=True, column_config=number_config(df), alt=alt_text, placeholder="–", **kw)
 
 
 def chart(df: pd.DataFrame, kind: str):
@@ -45,8 +45,10 @@ def chart(df: pd.DataFrame, kind: str):
             tooltip=[x, nums[0]])
         st.altair_chart(pie, alt=label)
         return
-    fn = {"bar": st.bar_chart, "line": st.line_chart, "area": st.area_chart}[kind]
-    fn(df, x=x, y=y, color=color, alt=label)
+    if kind == "bar":  # keep the query's order (e.g. biggest first) instead of alphabetical
+        st.bar_chart(df, x=x, y=y, color=color, sort=False, alt=label)
+    else:
+        {"line": st.line_chart, "area": st.area_chart}[kind](df, x=x, y=y, color=color, alt=label)
 
 
 def pin(res: dict):
