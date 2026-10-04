@@ -23,7 +23,7 @@ def test_load_and_query(db):
 
 
 def test_duplicate_name_gets_suffix(db):
-    assert db.load(CSV) == "sales_2"
+    assert db.load(CSV) == ["sales_2"]
 
 
 def test_rejects_unsupported_and_empty(tmp_path, db):

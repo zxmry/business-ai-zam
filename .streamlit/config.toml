@@ -1,0 +1,9 @@
+[theme]
+primaryColor = "#2563EB"
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+baseRadius = "8px"
+showWidgetBorder = true
+chartCategoricalColors = ["#2563EB", "#F97316", "#10B981", "#A855F7", "#EF4444", "#0EA5E9", "#EAB308", "#64748B"]
+
+[browser]
+gatherUsageStats = false

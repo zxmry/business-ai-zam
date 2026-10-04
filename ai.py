@@ -59,6 +59,14 @@ class Analyst:
     history: list = field(default_factory=list)  # full message list, so follow-ups work
 
     def ask(self, question: str) -> Answer:
+        start = len(self.history)
+        try:
+            return self._ask(question)
+        except Exception:
+            del self.history[start:]  # drop the half-finished turn so the next question starts clean
+            raise
+
+    def _ask(self, question: str) -> Answer:
         self.history.append({"role": "user", "content": question})
         system = SYSTEM.format(schema=self.db.schema_summary())
         last_sql, last_df = None, None
@@ -109,6 +117,11 @@ class Analyst:
         text = "".join(b.text for b in resp.content if b.type == "text")
         data = json.loads(text)
         return data["overview"], data["questions"][:5]
+
+
+def is_credit_error(e: Exception) -> bool:
+    """True when the account has no API credit (HTTP 400 'credit balance is too low')."""
+    return isinstance(e, anthropic.BadRequestError) and "credit balance" in str(e).lower()
 
 
 def _split_chart(text: str) -> tuple[str, str]:
