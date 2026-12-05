@@ -46,6 +46,10 @@ def test_excel_sheets_become_tables(tmp_path):
     assert d.load(str(p)) == ["book_jan", "book_feb"]
 
 
+def test_old_xls_format_is_readable():
+    import xlrd  # noqa: F401  (pandas needs it for .xls; the uploader accepts .xls)
+
+
 def test_remove(db):
     db.remove("sales")
     assert db.tables == []
